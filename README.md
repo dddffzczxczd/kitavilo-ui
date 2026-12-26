@@ -13,7 +13,3 @@ import { Button } from 'kitavilo-ui'
 ```
 
 主题和样式自动加载。查看[历史版本](https://github.com/dddffzczxczd/kitavilo-ui/releases)。
-
-## 初始项目
-
-[project/](project/) 提供 Electron + React + TypeScript 模板。使用 Node.js 24，在 `project/` 中运行 `npm ci` 和 `npm run dev`。
