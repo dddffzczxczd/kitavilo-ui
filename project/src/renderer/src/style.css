@@ -1,0 +1,5 @@
+html, body, #root { height: 100%; margin: 0; }
+body { color: var(--foreground); background: var(--background); }
+main { height: 100%; }
+.home { display: grid; place-items: center; min-height: 100%; }
+.preferences { display: grid; justify-items: start; gap: 12px; }
