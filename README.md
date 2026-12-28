@@ -6,12 +6,12 @@
 
 [最新正式版](https://github.com/dddffzczxczd/kitavilo-ui/releases/latest) · [全部版本](https://github.com/dddffzczxczd/kitavilo-ui/releases) · [查看完整应用示例](https://github.com/dddffzczxczd/kitavilo-project/blob/main/src/renderer/src/App.tsx)
 
-## 安装 v0.1.1
+## 安装 v0.1.2
 
 在应用的 `package.json` 所在目录运行以下命令。这个仓库提供编译好的组件包和发布工作流，无需克隆或在这里执行 `npm ci`。
 
 ```sh
-npm install https://github.com/dddffzczxczd/kitavilo-ui/releases/download/v0.1.1/kitavilo-ui.tgz
+npm install https://github.com/dddffzczxczd/kitavilo-ui/releases/download/v0.1.2/kitavilo-ui.tgz
 ```
 
 - React 和 React DOM 都需要满足 `^19.2.0`。可用 `npm ls react react-dom` 检查版本。
